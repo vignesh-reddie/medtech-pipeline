@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+psycopg[binary]
+pandas
+streamlit
+kafka-python
+fhir.resources
+hl7
+python-dotenv
+python-jose
+passlib[bcrypt]
+bcrypt
+requests
+pytest
+httpx
